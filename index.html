@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskNest — To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">YOUR PERSONAL TASK MANAGER</p>
+      <h1>TaskNest<span>.</span></h1>
+      <p class="subtitle">Small steps make a productive day.</p>
+    </header>
+
+    <form id="task-form">
+      <label class="visually-hidden" for="task-input">New task</label>
+      <input id="task-input" type="text" maxlength="120"
+             placeholder="What needs to get done?" autocomplete="off">
+      <button class="add-button" type="submit">Add task</button>
+    </form>
+
+    <section class="toolbar" aria-label="Task filters">
+      <p id="task-count" aria-live="polite">0 tasks left</p>
+      <div class="filters">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="active">Active</button>
+        <button class="filter" type="button" data-filter="done">Done</button>
+      </div>
+    </section>
+
+    <ul id="task-list" aria-label="Tasks"></ul>
+
+    <button id="clear-completed" class="clear-button" type="button">
+      Clear completed
+    </button>
+    <p id="empty-message" class="empty-message">No tasks here yet. Add one above.</p>
+  </main>
+</body>
+</html>
