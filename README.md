@@ -30,7 +30,7 @@ The app converts the tasks array to JSON text with `JSON.stringify()` and saves 
 - `app.js` — task interactions, filters, and localStorage
 
 ## Live demo
-Add your GitHub Pages URL here after publishing: https://aashishkishor.github.io/tasknest-todo/`
+Add your GitHub Pages URL here after publishing: https://aashishkishor.github.io/tasknest-todo/
 
 ## Author
 Aashish kishor 
